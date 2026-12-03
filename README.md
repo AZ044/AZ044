@@ -23,7 +23,9 @@
 - **[E-todo](https://github.com/AZ044/E-todo)**: dockerized full-stack todo app (React, Express, MariaDB, JWT).
 - **[Tracking-Time](https://github.com/AZ044/Tracking-Time)**: per-application time tracking on Windows (JavaFX, JNA).
 - **[yowl](https://github.com/AZ044/yowl)**: product design and MVP of a family imageboard (React, Express).
-- **[Sentinel X](https://github.com/AZ044/Sentinel-X)**: observability and detection stack for a deliberately vulnerable ticketing app (Node.js, Docker). Prometheus and Grafana for metrics, Wazuh with custom rules detecting brute force, SQL injection, IDOR, path traversal and SSRF, validated with scripted attack scenarios and a false-positive measurement on legitimate traffic.---
+- **[Sentinel X](https://github.com/AZ044/Sentinel-X)**: observability and detection stack for a deliberately vulnerable ticketing app (Node.js, Docker). Prometheus and Grafana for metrics, Wazuh with custom rules detecting brute force, SQL injection, IDOR, path traversal and SSRF, validated with scripted attack scenarios and a false-positive measurement on legitimate traffic.
+  
+---
 
 ## Security & Learning
 
